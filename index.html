@@ -190,6 +190,11 @@ img{max-width:100%;display:block}
 .result-watch-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;background:var(--sky-dark);color:#fff;font-size:16px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:14px 18px;border-radius:12px;text-decoration:none;box-shadow:0 4px 14px rgba(6,147,227,.35)}
 .result-watch-cta svg{width:16px;height:16px;fill:#fff;flex:0 0 auto}
 .result-watch-cta .cta-sub{display:block;font-size:11.5px;font-weight:600;letter-spacing:.02em;text-transform:none;margin-top:1px;color:#dff3fd}
+.prev-banner{display:flex;align-items:center;gap:14px;margin-top:16px;background:var(--sky-dark);color:#fff;border-radius:14px;padding:18px 20px;text-decoration:none;box-shadow:0 4px 14px rgba(6,147,227,.3)}
+.prev-banner-text{font-size:17px;font-weight:600;line-height:1.35}
+.prev-banner-text strong{font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.prev-banner-arrow{margin-left:auto;flex:0 0 auto;font-size:26px;font-weight:800;line-height:1}
+@media(max-width:560px){.prev-banner{padding:15px 16px}.prev-banner-text{font-size:15.5px}}
 .result-goals{margin-top:4px}
 .goal-game{padding:16px 0 4px;border-bottom:1px solid var(--line)}
 .goal-game:first-of-type{padding-top:2px}
@@ -305,8 +310,12 @@ img{max-width:100%;display:block}
         <div class="goal-row opp"><span class="goal-min">91&prime;</span><span class="goal-scorer">East Kilbride Colts Yellow</span><span class="goal-run">4 - 2</span><a class="goal-watch" href="https://app.veo.co/clubs/milngavie-fc/clips/310bcd50-c6ce-4673-bb8b-ceea613563af/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch Highlight</a></div>
       </div>
     </div>
-    <p style="margin:16px 0 2px;font-size:15px;font-weight:700;color:var(--ink);background:var(--sky-pale);border:1.5px solid var(--sky-dark);border-radius:12px">Looking for earlier games? <a href="https://sideshowtob.github.io/Milngavie2010/previous-results.html" style="color:var(--sky-dark);font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px">See the previous 4 results</a> <span aria-hidden="true" style="color:var(--sky-dark);font-weight:800">&#8594;</span></p>
   </div>
+
+  <a class="prev-banner" href="previous-results.html">
+    <span class="prev-banner-text">Want to know more about the last games? <strong>Click here to see the previous results</strong></span>
+    <span class="prev-banner-arrow" aria-hidden="true">&#8594;</span>
+  </a>
 
   <div class="section card has-xmas">
     <span class="xmas-fig" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Snowman"><path d="M14 32 L6 28 M50 32 L58 26" stroke="#7A4A21" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="47" r="13" fill="#fff" stroke="#CBD5E1" stroke-width="1.4"/><circle cx="32" cy="27" r="11" fill="#fff" stroke="#CBD5E1" stroke-width="1.4"/><rect x="20" y="6" width="24" height="5" rx="2" fill="#111"/><rect x="24" y="0" width="16" height="9" rx="2" fill="#111"/><rect x="24" y="7" width="16" height="3" fill="#C8102E"/><path d="M21 36 Q32 41 43 36 L41 42 Q32 46 23 42 Z" fill="#C8102E"/><circle cx="28" cy="25" r="1.6" fill="#111"/><circle cx="36" cy="25" r="1.6" fill="#111"/><polygon points="32,27 42,29 32,31" fill="#F97316"/><circle cx="32" cy="44" r="1.7" fill="#111"/><circle cx="32" cy="50" r="1.7" fill="#111"/></svg></span>
