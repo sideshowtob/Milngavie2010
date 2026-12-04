@@ -154,6 +154,19 @@ img{max-width:100%;display:block}
 .watch-row .w-date{font-size:13px;color:var(--muted);font-weight:600;margin-top:1px}
 .watch-row .w-comp{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sky-dark);margin-left:6px}
 .watch-btn{margin-left:auto;flex:0 0 auto;background:var(--black);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;white-space:nowrap}
+.result{padding:14px 0;border-bottom:1px solid var(--line)}
+.result:first-of-type{padding-top:2px}
+.result:last-child{border-bottom:none;padding-bottom:2px}
+.result-top{display:flex;align-items:center;gap:12px}
+.result-badge{width:36px;height:36px;flex:0 0 auto;border-radius:50%;background:var(--sky-dark);color:#fff;display:grid;place-items:center;font-weight:800;font-size:16px}
+.result-badge.loss{background:var(--xmas-red)}
+.result-opp{font-weight:800;font-size:16px;color:var(--black);line-height:1.2}
+.result-meta{font-size:13px;color:var(--muted);font-weight:600;margin-top:1px}
+.result-score{margin-left:auto;font-family:"Barlow Condensed";font-size:30px;color:var(--black);white-space:nowrap;line-height:1}
+.result-detail{font-size:14px;color:var(--ink);margin-top:8px;line-height:1.5}
+.result-detail b{color:var(--black);font-weight:800}
+.result-watch{display:inline-flex;align-items:center;gap:7px;margin-top:10px;background:var(--black);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:8px 13px;border-radius:999px;text-decoration:none}
+.result-watch svg{width:11px;height:11px;fill:#fff}
 .footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 10px 0;font-weight:500}
 .footer .club-line{color:var(--black);font-weight:800;letter-spacing:.04em}
 .xmas-greeting .fig{flex:0 0 auto}
@@ -269,17 +282,7 @@ img{max-width:100%;display:block}
     </table>
   </div>
 
-  <div class="section grid2">
-    <div class="card has-xmas">
-      <span class="xmas-fig" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Elf"><polygon points="20,33 5,27 17,43" fill="#F2C49B"/><polygon points="44,33 59,27 47,43" fill="#F2C49B"/><circle cx="32" cy="40" r="13" fill="#F2C49B"/><path d="M18 32 Q20 8 33 6 Q39 13 45 11 Q43 21 46 30 Q32 22 18 32 Z" fill="#176B3A"/><rect x="17" y="29" width="30" height="6" rx="3" fill="#C8102E"/><circle cx="46" cy="12" r="3.4" fill="#E9B44C"/><circle cx="26.5" cy="40" r="1.8" fill="#111"/><circle cx="37.5" cy="40" r="1.8" fill="#111"/><circle cx="21" cy="45" r="2.4" fill="#F5A08E" opacity=".7"/><circle cx="43" cy="45" r="2.4" fill="#F5A08E" opacity=".7"/><path d="M28 47 Q32 50 36 47" stroke="#8B5A2B" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span>
-      <h2>Four wins <em>in a row</em></h2>
-      <p class="sub">The current winning run.</p>
-      <div class="win-row"><span class="win-badge">W</span><div><div class="opp">v Wishaw Wycombe Wanderers</div><div class="date">31 October 2026</div></div><span class="score">7 - 1</span></div>
-      <div class="win-row"><span class="win-badge">W</span><div><div class="opp">v Central FC</div><div class="date">7 November 2026</div></div><span class="score">3 - 2</span></div>
-      <div class="win-row"><span class="win-badge">W</span><div><div class="opp">v Steins Thistle</div><div class="date">14 November 2026</div></div><span class="score">3 - 1</span></div>
-      <div class="win-row"><span class="win-badge">W</span><div><div class="opp">v East Kilbride Colts Yellow</div><div class="date">28 November 2026</div></div><span class="score">4 - 2</span></div>
-    </div>
-
+  <div class="section">
     <div class="card has-xmas">
       <span class="xmas-fig" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Christmas tree"><polygon points="32,1 34,6 39,6 35,9 36.5,14 32,11 27.5,14 29,9 25,6 30,6" fill="#E9B44C"/><polygon points="32,11 44,27 20,27" fill="#176B3A"/><polygon points="32,21 48,39 16,39" fill="#0E4D2A"/><polygon points="32,32 50,51 14,51" fill="#176B3A"/><rect x="29" y="51" width="6" height="7" fill="#7A4A21"/><circle cx="28" cy="24" r="2" fill="#C8102E"/><circle cx="37" cy="31" r="2" fill="#E9B44C"/><circle cx="25" cy="41" r="2" fill="#E9B44C"/><circle cx="40" cy="43" r="2" fill="#C8102E"/><circle cx="32" cy="47" r="2" fill="#fff"/></svg></span>
       <h2>Home <em>vs</em> Away</h2>
@@ -314,15 +317,33 @@ img{max-width:100%;display:block}
   </div>
 
   <div class="section card has-xmas">
-    <span class="xmas-fig" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Christmas bauble"><rect x="27" y="3" width="10" height="7" rx="2" fill="#C99327"/><path d="M32 10 L32 16" stroke="#C99327" stroke-width="2.4"/><circle cx="32" cy="38" r="22" fill="#C8102E" stroke="#8F0A20" stroke-width="1.2"/><path d="M13 32 Q32 40 51 32 L51 40 Q32 48 13 40 Z" fill="#E9B44C"/><circle cx="24" cy="26" r="4" fill="#FF8A95" opacity=".85"/><circle cx="40" cy="50" r="2.2" fill="#fff" opacity=".7"/></svg></span>
-    <h2>Watch the <em>Games</em></h2>
-    <p class="sub">The last 5 games on Veo. All public, no login needed to watch.</p>
-    <div>
-      <a class="watch-row" href="https://app.veo.co/matches/20261128-milngavie-2010-vs-east-kilbride-colts-yellow-v8a57249/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v East Kilbride Colts Yellow</span><span class="w-comp">League</span><span class="w-date" style="display:block">28 November 2026</span></span><span class="watch-btn">Watch</span></a>
-      <a class="watch-row" href="https://app.veo.co/matches/20261114-milngavie-2010-vs-steins-thistle-va078dcc/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v Steins Thistle</span><span class="w-comp">League</span><span class="w-date" style="display:block">14 November 2026</span></span><span class="watch-btn">Watch</span></a>
-      <a class="watch-row" href="https://app.veo.co/matches/20261107-milngavie-2010-vs-central-fc-v2d3e530/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v Central FC</span><span class="w-comp">Central Cup</span><span class="w-date" style="display:block">7 November 2026</span></span><span class="watch-btn">Watch</span></a>
-      <a class="watch-row" href="https://app.veo.co/matches/20261031-milngavie-2010-vs-wishaw-wycombe-wanderers-vb65d633/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v Wishaw Wycombe Wanderers</span><span class="w-comp">League</span><span class="w-date" style="display:block">31 October 2026</span></span><span class="watch-btn">Watch</span></a>
-      <a class="watch-row" href="https://app.veo.co/matches/20261024-milngavie-2010-vs-east-kilbride-colts-red-v7d0e80e/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v East Kilbride Colts Red</span><span class="w-comp">League</span><span class="w-date" style="display:block">24 October 2026</span></span><span class="watch-btn">Watch</span></a>
+    <span class="xmas-fig" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Elf"><polygon points="20,33 5,27 17,43" fill="#F2C49B"/><polygon points="44,33 59,27 47,43" fill="#F2C49B"/><circle cx="32" cy="40" r="13" fill="#F2C49B"/><path d="M18 32 Q20 8 33 6 Q39 13 45 11 Q43 21 46 30 Q32 22 18 32 Z" fill="#176B3A"/><rect x="17" y="29" width="30" height="6" rx="3" fill="#C8102E"/><circle cx="46" cy="12" r="3.4" fill="#E9B44C"/><circle cx="26.5" cy="40" r="1.8" fill="#111"/><circle cx="37.5" cy="40" r="1.8" fill="#111"/><circle cx="21" cy="45" r="2.4" fill="#F5A08E" opacity=".7"/><circle cx="43" cy="45" r="2.4" fill="#F5A08E" opacity=".7"/><path d="M28 47 Q32 50 36 47" stroke="#8B5A2B" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span>
+    <h2>Recent <em>Results</em></h2>
+    <p class="sub">The 5 most recent results, newest first. The Blues have won their last four games. All games are public on Veo, no login needed to watch.</p>
+    <div class="result">
+      <div class="result-top"><span class="result-badge">W</span><div><div class="result-opp">v East Kilbride Colts Yellow</div><div class="result-meta">28 November 2026 &nbsp;•&nbsp; League &nbsp;•&nbsp; Away</div></div><span class="result-score">4 - 2</span></div>
+      <p class="result-detail"><b>Scorers:</b> Arran Greig, Calum Brown, Lewis Kopec, Ruaridh Todd<br><b>Man of the Match:</b> Harry Lynch</p>
+      <a class="result-watch" href="https://app.veo.co/matches/20261128-milngavie-2010-vs-east-kilbride-colts-yellow-v8a57249/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch</a>
+    </div>
+    <div class="result">
+      <div class="result-top"><span class="result-badge">W</span><div><div class="result-opp">v Steins Thistle</div><div class="result-meta">14 November 2026 &nbsp;•&nbsp; League &nbsp;•&nbsp; Home</div></div><span class="result-score">3 - 1</span></div>
+      <p class="result-detail"><b>Scorers:</b> Lewis Kopec, Matthew Davies 2<br><b>Man of the Match:</b> Matthew Davies</p>
+      <a class="result-watch" href="https://app.veo.co/matches/20261114-milngavie-2010-vs-steins-thistle-va078dcc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch</a>
+    </div>
+    <div class="result">
+      <div class="result-top"><span class="result-badge">W</span><div><div class="result-opp">v Central FC</div><div class="result-meta">7 November 2026 &nbsp;•&nbsp; Central Cup &nbsp;•&nbsp; Away</div></div><span class="result-score">3 - 2</span></div>
+      <p class="result-detail"><b>Scorers:</b> Calum Brown, Matthew Davies<br><b>Man of the Match:</b> Matthew Davies</p>
+      <a class="result-watch" href="https://app.veo.co/matches/20261107-milngavie-2010-vs-central-fc-v2d3e530/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch</a>
+    </div>
+    <div class="result">
+      <div class="result-top"><span class="result-badge">W</span><div><div class="result-opp">v Wishaw Wycombe Wanderers</div><div class="result-meta">31 October 2026 &nbsp;•&nbsp; League &nbsp;•&nbsp; Away</div></div><span class="result-score">7 - 1</span></div>
+      <p class="result-detail"><b>Scorers:</b> Calum Brown 3, Lyle McNabb 2, Matthew Davies, Samuel Carrick<br><b>Man of the Match:</b> Calum Brown</p>
+      <a class="result-watch" href="https://app.veo.co/matches/20261031-milngavie-2010-vs-wishaw-wycombe-wanderers-vb65d633/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch</a>
+    </div>
+    <div class="result">
+      <div class="result-top"><span class="result-badge loss">L</span><div><div class="result-opp">v East Kilbride Colts Red</div><div class="result-meta">24 October 2026 &nbsp;•&nbsp; League &nbsp;•&nbsp; Away</div></div><span class="result-score">3 - 5</span></div>
+      <p class="result-detail"><b>Scorers:</b> Calum Brown, Jacob Bickett, Lewis Donnelly<br><b>Man of the Match:</b> Calum Brown and Zach Greer</p>
+      <a class="result-watch" href="https://app.veo.co/matches/20261024-milngavie-2010-vs-east-kilbride-colts-red-v7d0e80e/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch</a>
     </div>
   </div>
 
