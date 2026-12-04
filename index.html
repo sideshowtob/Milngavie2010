@@ -67,6 +67,16 @@ img{max-width:100%;display:block}
 .mini-row:last-child{border-bottom:none}
 .mini-row.us{background:var(--sky-pale);border-radius:8px;padding-left:10px;padding-right:10px;font-weight:800}
 .mini-row .pts{font-weight:800;color:var(--black);white-space:nowrap}
+.league-table{width:100%;border-collapse:collapse;font-size:15px}
+.league-table th,.league-table td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}
+.league-table thead th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:800;border-bottom:2px solid var(--line)}
+.league-table td:first-child,.league-table th:first-child{text-align:center;color:var(--muted);font-weight:700;width:30px}
+.league-table .team-c{text-align:left;font-weight:700;color:var(--black)}
+.league-table .pts-c{font-weight:800;color:var(--black)}
+.league-table tbody tr.us td{background:var(--sky-pale);font-weight:700}
+.league-table tbody tr.us .team-c{font-weight:800}
+.league-table tbody tr:last-child td{border-bottom:none}
+@media(max-width:560px){.league-table{font-size:13px}.league-table th,.league-table td{padding:7px 3px}.league-table td:first-child,.league-table th:first-child{width:22px}}
 .scorer{text-align:center;padding:8px 0 2px}
 .scorer .goals{font-family:"Barlow Condensed";font-size:64px;line-height:.9;color:var(--black)}
 .scorer .goals span{color:var(--sky-dark);font-size:36px}
@@ -150,30 +160,35 @@ img{max-width:100%;display:block}
     </div>
   </div>
 
-  <div class="section grid2">
-    <div class="card">
-      <h2>League <em>position</em></h2>
-      <p class="sub">CSFA 2010s (D) Div 26/27</p>
-      <div class="league-pos">
-        <div class="pos">3rd</div>
-        <div class="pos-label">13 points<span>from 7 league games</span></div>
-      </div>
-      <div class="mini-table">
-        <div class="mini-row"><span>1 &nbsp; Steins Thistle</span><span class="pts">16 pts</span></div>
-        <div class="mini-row"><span>2 &nbsp; Bonnybridge</span><span class="pts">14 pts</span></div>
-        <div class="mini-row us"><span>3 &nbsp; Blues</span><span class="pts">13 pts</span></div>
-      </div>
+  <div class="section card">
+    <h2>League <em>position</em></h2>
+    <p class="sub">CSFA 2010s (D) Div 26/27 &nbsp;•&nbsp; Top five</p>
+    <div class="league-pos">
+      <div class="pos">3rd</div>
+      <div class="pos-label">13 points<span>from 7 league games</span></div>
     </div>
+    <table class="league-table">
+      <thead>
+        <tr><th scope="col">#</th><th scope="col" class="team-c">Team</th><th scope="col">P</th><th scope="col">W</th><th scope="col">D</th><th scope="col">L</th><th scope="col">GF</th><th scope="col">GA</th><th scope="col">GD</th><th scope="col">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td class="team-c">Steins Thistle</td><td>7</td><td>5</td><td>1</td><td>1</td><td>43</td><td>13</td><td>+30</td><td class="pts-c">16</td></tr>
+        <tr><td>2</td><td class="team-c">Bonnybridge</td><td>7</td><td>4</td><td>2</td><td>1</td><td>22</td><td>15</td><td>+7</td><td class="pts-c">14</td></tr>
+        <tr class="us"><td>3</td><td class="team-c">Milngavie</td><td>7</td><td>4</td><td>1</td><td>2</td><td>26</td><td>18</td><td>+8</td><td class="pts-c">13</td></tr>
+        <tr><td>4</td><td class="team-c">East Kilbride Colts</td><td>5</td><td>4</td><td>0</td><td>1</td><td>24</td><td>11</td><td>+13</td><td class="pts-c">12</td></tr>
+        <tr><td>5</td><td class="team-c">East Kilbride Burgh United</td><td>8</td><td>4</td><td>0</td><td>4</td><td>29</td><td>38</td><td>−9</td><td class="pts-c">12</td></tr>
+      </tbody>
+    </table>
+  </div>
 
-    <div class="card">
-      <h2>Top <em>scorers</em></h2>
-      <p class="sub">Leading the scoring for the Blues so far this season.</p>
-      <div class="mini-table">
-        <div class="mini-row us"><span>1 &nbsp; Calum Brown</span><span class="pts">10 goals</span></div>
-        <div class="mini-row"><span>2 &nbsp; Matthew Davies</span><span class="pts">7 goals</span></div>
-        <div class="mini-row"><span>3 &nbsp; Miles McNulty</span><span class="pts">5 goals</span></div>
-        <div class="mini-row"><span>3 &nbsp; Russell Lee</span><span class="pts">5 goals</span></div>
-      </div>
+  <div class="section card">
+    <h2>Top <em>scorers</em></h2>
+    <p class="sub">Leading the scoring for the Blues so far this season.</p>
+    <div class="mini-table">
+      <div class="mini-row us"><span>1 &nbsp; Calum Brown</span><span class="pts">10 goals</span></div>
+      <div class="mini-row"><span>2 &nbsp; Matthew Davies</span><span class="pts">7 goals</span></div>
+      <div class="mini-row"><span>3 &nbsp; Miles McNulty</span><span class="pts">5 goals</span></div>
+      <div class="mini-row"><span>3 &nbsp; Russell Lee</span><span class="pts">5 goals</span></div>
     </div>
   </div>
 
@@ -224,7 +239,7 @@ img{max-width:100%;display:block}
     <div class="gotm-row"><span class="month">Aug</span><span class="winner">Russell Lee</span></div>
     <div class="gotm-row"><span class="month">Sep</span><span class="winner">Russell Lee</span></div>
     <div class="gotm-row"><span class="month">Oct</span><span class="winner">Calum Brown</span></div>
-    <div class="gotm-row"><span class="month">Nov</span><span class="winner">Lewis Kopec</span><span class="note"><span class="gotm-open">Poll open &nbsp;<strong>•</strong>&nbsp; Closes 13 Dec 2026</span></span></div>
+    <div class="gotm-row"><span class="month">Nov</span><span class="gotm-open">Poll open &nbsp;<strong>•</strong>&nbsp; Closes 13 Dec 2026</span></div>
   </div>
 
   <p class="footer">
