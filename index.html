@@ -101,6 +101,24 @@ img{max-width:100%;display:block}
 .scorer .goals span{color:var(--sky-dark);font-size:36px}
 .scorer .name{font-family:"Barlow Condensed";font-size:32px;text-transform:uppercase;color:var(--black);margin-top:8px}
 .scorer .label{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.scorers-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+@media(max-width:700px){.scorers-grid{grid-template-columns:1fr;gap:0}}
+.scorer-item{padding:9px 2px 11px;border-bottom:1px solid var(--line)}
+.scorer-item:last-child{border-bottom:none}
+.scorer-item.top{background:var(--sky-pale);border:1px solid #cdeefb;border-radius:12px;padding:10px 12px 12px;margin:0 -2px 4px}
+.scorer-head{display:flex;align-items:baseline;gap:8px}
+.scorer-rank{font-size:12px;font-weight:800;color:var(--muted);min-width:20px;text-align:center;flex:0 0 auto}
+.scorer-item.top .scorer-rank{color:var(--sky-dark)}
+.scorer-name{font-weight:700;color:var(--black);font-size:15.5px;flex:1;line-height:1.2}
+.scorer-item.top .scorer-name{font-weight:800;font-size:16px}
+.scorer-goals{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1;color:var(--black);font-weight:700;white-space:nowrap}
+.scorer-item.top .scorer-goals{color:var(--sky-dark);font-size:26px}
+.scorer-goals small{font-family:"Barlow",sans-serif;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:3px}
+.scorer-bar-track{height:8px;background:#eef2f5;border-radius:999px;margin-top:8px;overflow:hidden}
+.scorer-item.top .scorer-bar-track{background:#fff}
+.scorer-bar{height:100%;background:var(--sky);border-radius:999px}
+.scorer-item.top .scorer-bar{background:var(--sky-dark)}
+.scorer-item.low .scorer-bar{background:#9adcf5}
 .win-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .win-row:last-child{border-bottom:none}
 .win-badge{width:36px;height:36px;flex:0 0 auto;border-radius:50%;background:var(--sky-dark);color:#fff;display:grid;place-items:center;font-weight:800;font-size:16px}
@@ -260,28 +278,27 @@ img{max-width:100%;display:block}
     <span class="xmas-fig small" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Santa"><path d="M32 4 C40 4 44 11 50 15 L48 22 C40 16 24 16 16 22 L14 15 C20 11 24 4 32 4 Z" fill="#C8102E"/><circle cx="50" cy="18" r="4.5" fill="#fff" stroke="#CBD5E1" stroke-width="1.2"/><rect x="13" y="20" width="38" height="8" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="1"/><circle cx="32" cy="38" r="12" fill="#F2C49B"/><path d="M20 35 Q20 57 32 59 Q44 57 44 35 Q40 46 32 46 Q24 46 20 35 Z" fill="#fff" stroke="#CBD5E1" stroke-width="1"/><circle cx="27" cy="36" r="1.8" fill="#111"/><circle cx="37" cy="36" r="1.8" fill="#111"/><circle cx="32" cy="41" r="2.4" fill="#E88B7D"/></svg></span>
     <h2>Goal<em>scorers</em></h2>
     <p class="sub">Every player on the scoresheet for the Blues this season.</p>
-    <table class="league-table">
-      <thead>
-        <tr><th scope="col">#</th><th scope="col" class="team-c">Player</th><th scope="col">Goals</th></tr>
-      </thead>
-      <tbody>
-        <tr class="us"><td>1</td><td class="team-c">Calum Brown</td><td class="pts-c">10</td></tr>
-        <tr><td>2</td><td class="team-c">Matthew Davies</td><td class="pts-c">7</td></tr>
-        <tr><td>3</td><td class="team-c">Miles McNulty</td><td class="pts-c">5</td></tr>
-        <tr><td>3</td><td class="team-c">Russell Lee</td><td class="pts-c">5</td></tr>
-        <tr><td>6</td><td class="team-c">Lyle McNabb</td><td class="pts-c">4</td></tr>
-        <tr><td>7</td><td class="team-c">Lewis Kopec</td><td class="pts-c">3</td></tr>
-        <tr><td>8</td><td class="team-c">Arran Greig</td><td class="pts-c">2</td></tr>
-        <tr><td>8</td><td class="team-c">Kenneth McMillan</td><td class="pts-c">2</td></tr>
-        <tr><td>8</td><td class="team-c">Ruaridh Todd</td><td class="pts-c">2</td></tr>
-        <tr><td>8</td><td class="team-c">Samuel Carrick</td><td class="pts-c">2</td></tr>
-        <tr><td>12</td><td class="team-c">Aiden Shannon</td><td class="pts-c">1</td></tr>
-        <tr><td>12</td><td class="team-c">Connor Mackay</td><td class="pts-c">1</td></tr>
-        <tr><td>12</td><td class="team-c">Harris Banks</td><td class="pts-c">1</td></tr>
-        <tr><td>12</td><td class="team-c">Jacob Bickett</td><td class="pts-c">1</td></tr>
-        <tr><td>12</td><td class="team-c">Lewis Donnelly</td><td class="pts-c">1</td></tr>
-      </tbody>
-    </table>
+    <div class="scorers-grid">
+      <div>
+        <div class="scorer-item top"><div class="scorer-head"><span class="scorer-rank">1</span><span class="scorer-name">Calum Brown</span><span class="scorer-goals">10<small>goals</small></span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:100%"></div></div></div>
+        <div class="scorer-item"><div class="scorer-head"><span class="scorer-rank">2</span><span class="scorer-name">Matthew Davies</span><span class="scorer-goals">7</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:70%"></div></div></div>
+        <div class="scorer-item"><div class="scorer-head"><span class="scorer-rank">3</span><span class="scorer-name">Miles McNulty</span><span class="scorer-goals">5</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:50%"></div></div></div>
+        <div class="scorer-item"><div class="scorer-head"><span class="scorer-rank">3</span><span class="scorer-name">Russell Lee</span><span class="scorer-goals">5</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:50%"></div></div></div>
+        <div class="scorer-item"><div class="scorer-head"><span class="scorer-rank">6</span><span class="scorer-name">Lyle McNabb</span><span class="scorer-goals">4</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:40%"></div></div></div>
+        <div class="scorer-item"><div class="scorer-head"><span class="scorer-rank">7</span><span class="scorer-name">Lewis Kopec</span><span class="scorer-goals">3</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:30%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">8</span><span class="scorer-name">Arran Greig</span><span class="scorer-goals">2</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:20%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">8</span><span class="scorer-name">Kenneth McMillan</span><span class="scorer-goals">2</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:20%"></div></div></div>
+      </div>
+      <div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">8</span><span class="scorer-name">Ruaridh Todd</span><span class="scorer-goals">2</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:20%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">8</span><span class="scorer-name">Samuel Carrick</span><span class="scorer-goals">2</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:20%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">12</span><span class="scorer-name">Aiden Shannon</span><span class="scorer-goals">1</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:10%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">12</span><span class="scorer-name">Connor Mackay</span><span class="scorer-goals">1</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:10%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">12</span><span class="scorer-name">Harris Banks</span><span class="scorer-goals">1</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:10%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">12</span><span class="scorer-name">Jacob Bickett</span><span class="scorer-goals">1</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:10%"></div></div></div>
+        <div class="scorer-item low"><div class="scorer-head"><span class="scorer-rank">12</span><span class="scorer-name">Lewis Donnelly</span><span class="scorer-goals">1</span></div><div class="scorer-bar-track" aria-hidden="true"><div class="scorer-bar" style="width:10%"></div></div></div>
+      </div>
+    </div>
   </div>
 
   <div class="section">
