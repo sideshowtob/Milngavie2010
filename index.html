@@ -146,6 +146,14 @@ img{max-width:100%;display:block}
 .gotm-row .note{margin-left:auto;text-align:right}
 .gotm-open{display:inline-block;background:var(--black);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px}
 .gotm-open strong{color:var(--sky)}
+.watch-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.watch-row:last-child{border-bottom:none}
+.watch-play{width:38px;height:38px;flex:0 0 auto;border-radius:50%;background:var(--sky-dark);display:grid;place-items:center}
+.watch-play svg{width:15px;height:15px;fill:#fff;margin-left:2px}
+.watch-row .w-opp{font-weight:700;font-size:15px;color:var(--black);line-height:1.25}
+.watch-row .w-date{font-size:13px;color:var(--muted);font-weight:600;margin-top:1px}
+.watch-row .w-comp{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sky-dark);margin-left:6px}
+.watch-btn{margin-left:auto;flex:0 0 auto;background:var(--black);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;white-space:nowrap}
 .footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 10px 0;font-weight:500}
 .footer .club-line{color:var(--black);font-weight:800;letter-spacing:.04em}
 .xmas-greeting .fig{flex:0 0 auto}
@@ -302,6 +310,19 @@ img{max-width:100%;display:block}
     <div class="loc-strip tbc">
       <span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg></span>
       <span><span class="loc-name">Venue to be confirmed</span><br><span class="loc-sub">Royal Albert away, details to follow</span></span>
+    </div>
+  </div>
+
+  <div class="section card has-xmas">
+    <span class="xmas-fig" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Christmas bauble"><rect x="27" y="3" width="10" height="7" rx="2" fill="#C99327"/><path d="M32 10 L32 16" stroke="#C99327" stroke-width="2.4"/><circle cx="32" cy="38" r="22" fill="#C8102E" stroke="#8F0A20" stroke-width="1.2"/><path d="M13 32 Q32 40 51 32 L51 40 Q32 48 13 40 Z" fill="#E9B44C"/><circle cx="24" cy="26" r="4" fill="#FF8A95" opacity=".85"/><circle cx="40" cy="50" r="2.2" fill="#fff" opacity=".7"/></svg></span>
+    <h2>Watch the <em>Games</em></h2>
+    <p class="sub">The last 5 games on Veo. All public, no login needed to watch.</p>
+    <div>
+      <a class="watch-row" href="https://app.veo.co/matches/20261128-milngavie-2010-vs-east-kilbride-colts-yellow-v8a57249/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v East Kilbride Colts Yellow</span><span class="w-comp">League</span><span class="w-date" style="display:block">28 November 2026</span></span><span class="watch-btn">Watch</span></a>
+      <a class="watch-row" href="https://app.veo.co/matches/20261114-milngavie-2010-vs-steins-thistle-va078dcc/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v Steins Thistle</span><span class="w-date" style="display:block">14 November 2026</span></span><span class="watch-btn">Watch</span></a>
+      <a class="watch-row" href="https://app.veo.co/matches/20261107-milngavie-2010-vs-central-fc-v2d3e530/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v Central FC</span><span class="w-date" style="display:block">7 November 2026</span></span><span class="watch-btn">Watch</span></a>
+      <a class="watch-row" href="https://app.veo.co/matches/20261031-milngavie-2010-vs-wishaw-wycombe-wanderers-vb65d633/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v Wishaw Wycombe Wanderers</span><span class="w-date" style="display:block">31 October 2026</span></span><span class="watch-btn">Watch</span></a>
+      <a class="watch-row" href="https://app.veo.co/matches/20261024-milngavie-2010-vs-east-kilbride-colts-red-v7d0e80e/" target="_blank" rel="noopener"><span class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><span class="w-opp">v East Kilbride Colts Red</span><span class="w-date" style="display:block">24 October 2026</span></span><span class="watch-btn">Watch</span></a>
     </div>
   </div>
 
