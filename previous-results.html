@@ -38,6 +38,14 @@
         --gold-bg: #f6c945;
         --gold-border: #d9a400;
         --gold-ink: #3d2c00;
+        --goal-bg: #e8f4fc;
+        --goal-border: #a9d6f3;
+        --opp-box-bg: #eef2f5;
+        --opp-box-border: #cdd8e0;
+        --key-box-bg: #fff8db;
+        --key-box-border: #d9a400;
+        --key-minute: #8a6d00;
+        --run-bg: #ffffff;
       }
       @media (prefers-color-scheme: dark) {
         :root {
@@ -60,6 +68,14 @@
           --gold-bg: #e9bc3f;
           --gold-border: #c79a1e;
           --gold-ink: #241a00;
+          --goal-bg: #17384d;
+          --goal-border: #2f5f82;
+          --opp-box-bg: #1f2f3c;
+          --opp-box-border: #354c5e;
+          --key-box-bg: #3b3210;
+          --key-box-border: #c79a1e;
+          --key-minute: #e9bc3f;
+          --run-bg: #0c141b;
         }
       }
 
@@ -238,13 +254,20 @@
       .motm strong { color: var(--ink); }
 
       /* ---------- Goal rows ---------- */
-      .goals { margin-top: 6px; }
+      .goals {
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
       .goal {
         display: flex;
         align-items: center;
         gap: 10px;
-        padding: 9px 0;
-        border-bottom: 1px dashed var(--row-line);
+        padding: 10px 12px;
+        background: var(--goal-bg);
+        border: 1px solid var(--goal-border);
+        border-radius: 12px;
       }
       .goal .minute {
         flex: 0 0 56px;
@@ -291,7 +314,8 @@
       .goal .run {
         flex: 0 0 52px;
         text-align: center;
-        background: var(--pill-bg);
+        background: var(--run-bg);
+        border: 1px solid var(--goal-border);
         color: var(--pill-ink);
         border-radius: 999px;
         padding: 4px 0;
@@ -316,11 +340,23 @@
         vertical-align: 2px;
       }
 
-      /* Opposition rows: same size, grey only */
+      /* Opposition rows: same size, grey box */
+      .goal.opp {
+        background: var(--opp-box-bg);
+        border-color: var(--opp-box-border);
+      }
       .goal.opp .minute { color: var(--opp); }
       .goal.opp .scorer { color: var(--opp-ink); }
       .goal.opp .watch { background: var(--watch-opp-bg); color: var(--watch-opp-ink); }
-      .goal.opp .run { color: var(--opp-ink); }
+      .goal.opp .run { color: var(--opp-ink); border-color: var(--opp-box-border); }
+
+      /* Key moment rows: gold box */
+      .goal.key {
+        background: var(--key-box-bg);
+        border-color: var(--key-box-border);
+      }
+      .goal.key .minute { color: var(--key-minute); }
+      .goal.key .run { border-color: var(--key-box-border); }
 
       .watch-game {
         display: inline-flex;
@@ -380,7 +416,7 @@
 
       @media (max-width: 560px) {
         .card { padding: 18px 12px 6px; }
-        .goal { gap: 6px; }
+        .goal { gap: 6px; padding: 8px 8px; border-radius: 10px; }
         .goal .minute { flex-basis: 46px; font-size: 17px; }
         .goal .ball { flex-basis: 15px; font-size: 12px; }
         .goal .scorer { font-size: 15px; }
@@ -465,7 +501,7 @@
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/ebf1ce6f-b81d-4c91-9663-ada7c1a23678/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">4 - 1</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">87&prime;</span>
               <span class="ball empty" aria-hidden="true">&#9917;</span>
               <span class="scorer">Harry Lynch<span class="key-badge">Penalty save</span></span>
@@ -517,7 +553,7 @@
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/56328be6-050c-4d91-98b1-0c662fd46767/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">2 - 1</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">41&prime;</span>
               <span class="ball" aria-hidden="true">&#9917;</span>
               <span class="scorer">Matthew Davies<span class="key-badge">Brace</span></span>
@@ -570,7 +606,7 @@
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/8585c4cb-5758-41a3-9594-cf6d5b1e619d/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">2 - 2</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">90+3&prime;</span>
               <span class="ball" aria-hidden="true">&#9917;</span>
               <span class="scorer">Own Goal<span class="key-badge">Last minute winner</span></span>
@@ -630,14 +666,14 @@
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/acecd6a6-9ca0-4b25-bb72-376486a04099/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">4 - 1</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">45&prime;</span>
               <span class="ball" aria-hidden="true">&#9917;</span>
               <span class="scorer">Calum Brown<span class="key-badge">Hat-trick</span></span>
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/e0e1852f-335b-44fb-816b-399691431475/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">5 - 1</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">50&prime;</span>
               <span class="ball" aria-hidden="true">&#9917;</span>
               <span class="scorer">Lyle McNabb<span class="key-badge">Brace</span></span>
@@ -683,7 +719,7 @@
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/2a5bd8dd-f99e-464b-b280-b3f48adefa33/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">1 - 1</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">22&prime;</span>
               <span class="ball" aria-hidden="true">&#9917;</span>
               <span class="scorer">Jacob Bickett<span class="key-badge">First goal</span></span>
@@ -711,7 +747,7 @@
               <a class="watch" href="https://app.veo.co/clubs/milngavie-fc/clips/57bb0c23-50bb-48a1-8be9-fbb9984bf6bf/" target="_blank" rel="noopener">Watch Highlight</a>
               <span class="run">2 - 4</span>
             </div>
-            <div class="goal">
+            <div class="goal key">
               <span class="minute">75&prime;</span>
               <span class="ball" aria-hidden="true">&#9917;</span>
               <span class="scorer">Lewis Donnelly<span class="key-badge">First goal</span></span>
