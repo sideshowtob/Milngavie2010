@@ -228,8 +228,8 @@ body.lightbox-open{overflow:hidden}
 .goal-game-opp{font-weight:800;font-size:16px;color:var(--black);line-height:1.2}
 .goal-game-meta{font-size:13px;color:var(--muted);font-weight:600;margin-top:1px}
 .goal-game-score{margin-left:auto;font-family:"Barlow Condensed";font-size:30px;color:var(--black);white-space:nowrap;line-height:1}
-.goal-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
-.goal-row:last-child{border-bottom:none}
+.goal-row{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#eaf7fe 0%,#dff3fd 55%,#cdeefb 100%);border:2px solid var(--sky);border-radius:14px;padding:13px 12px;margin-top:10px;box-shadow:0 6px 18px rgba(66,188,237,.28),0 0 0 4px rgba(66,188,237,.12);flex-wrap:wrap}
+.goal-row:first-child{margin-top:2px}
 .goal-min{font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:700;color:var(--sky-dark);min-width:44px;flex:0 0 auto;line-height:1}
 .goal-scorer{font-weight:700;font-size:15.5px;color:var(--black);flex:1;line-height:1.25}
 .goal-run{flex:0 0 auto;background:var(--sky-pale);border:1px solid #cdeefb;border-radius:999px;padding:4px 11px;font-family:"Barlow Condensed",sans-serif;font-size:17px;font-weight:700;color:var(--black);white-space:nowrap;line-height:1.1}
@@ -238,14 +238,16 @@ body.lightbox-open{overflow:hidden}
 .goal-row .goal-watch{order:3}
 .goal-row .goal-run{order:4}
 .goal-row.moment{background:linear-gradient(135deg,#fff7cf 0%,#fdf6e0 55%,#fbeaa8 100%);border:2px solid var(--gold);border-radius:14px;padding:13px 12px;margin-top:10px;box-shadow:0 6px 18px rgba(233,180,76,.38),0 0 0 4px rgba(233,180,76,.14);flex-wrap:wrap}
+.goal-row .goal-run{background:#fff;border:1.5px solid var(--sky);box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .goal-row.moment .goal-min{color:#7a5c00;font-size:25px}
 .goal-row.moment .goal-scorer{font-size:17.5px;font-weight:800}
 .goal-row.moment .goal-run{background:#fff;border:1.5px solid var(--gold);box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .goal-emoji{font-size:19px;line-height:1;margin-right:2px;vertical-align:-2px}
+.goal-row.opp{background:linear-gradient(135deg,#f4f6f8 0%,#eef2f5 55%,#e2e8ee 100%);border:2px solid #c3ced6;box-shadow:0 6px 18px rgba(95,107,118,.18),0 0 0 4px rgba(95,107,118,.08)}
 .goal-row.opp .goal-min{color:var(--muted)}
 .goal-row.opp .goal-scorer{color:var(--muted)}
-.goal-row.opp .goal-run{background:var(--grey);border-color:var(--line);color:var(--muted)}
-.goal-row.opp .goal-watch{background:var(--grey);border:1px solid var(--line);color:var(--muted)}
+.goal-row.opp .goal-run{background:#fff;border:1.5px solid #c3ced6;color:var(--muted);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.goal-row.opp .goal-watch{background:#fff;border:1px solid #c3ced6;color:var(--muted)}
 .goal-row.opp .goal-watch svg{fill:var(--muted)}
 .moment-tag{flex:0 0 auto;background:var(--xmas-green);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 6px rgba(14,77,42,.3)}
 .key-badge{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:999px;background:var(--gold);border:1px solid #c99327;color:#3d2c00;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;vertical-align:2px}
