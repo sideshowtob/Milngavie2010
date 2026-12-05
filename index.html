@@ -248,6 +248,7 @@ body.lightbox-open{overflow:hidden}
 .goal-row.opp .goal-watch{background:var(--grey);border:1px solid var(--line);color:var(--muted)}
 .goal-row.opp .goal-watch svg{fill:var(--muted)}
 .moment-tag{flex:0 0 auto;background:var(--xmas-green);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 6px rgba(14,77,42,.3)}
+.key-badge{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:999px;background:var(--gold);border:1px solid #c99327;color:#3d2c00;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;vertical-align:2px}
 @media(max-width:560px){.goal-min{min-width:38px;font-size:20px}.goal-scorer{font-size:14.5px}.goal-watch{padding:7px 10px}.moment-tag{font-size:10px;padding:5px 8px}}
 .footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 10px 0;font-weight:500}
 .footer .club-line{color:var(--black);font-weight:800;letter-spacing:.04em}
@@ -308,11 +309,12 @@ body.lightbox-open{overflow:hidden}
       <div class="result-layout">
         <div class="result-main">
           <div class="result-top"><span class="result-badge">W</span><div><div class="result-opp">v Central FC</div><div class="result-meta">5 December 2026 &nbsp;•&nbsp; League Cup Semi Final &nbsp;•&nbsp; Balfron High School</div></div><span class="result-score">2 - 0</span></div>
+          <a class="result-watch-cta" href="https://app.veo.co/matches/20261205-milngavie-2010-vs-central-fc-v346db47/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Watch the full game on Veo<span class="cta-sub">The whole match, no login needed. Goal highlights are in the timeline below.</span></span></a>
           <p class="result-detail"><b>Man of the Match:</b> TBC, to be confirmed tomorrow</p>
-          <p class="veo-note">The Veo footage is still uploading, so goal times and Watch Highlight links will be added once it is available.</p>
+          <p class="veo-note">All goal times below are the match clock as shown in Veo, with 45+ and 90+ for stoppage time.</p>
           <div class="result-goals">
-            <div class="goal-row"><span class="goal-scorer"><span class="goal-emoji" aria-hidden="true">⚽</span> Daragh McDaid</span><span class="goal-run">1 - 0</span></div>
-            <div class="goal-row"><span class="goal-scorer"><span class="goal-emoji" aria-hidden="true">⚽</span> Miles McNulty</span><span class="goal-run">2 - 0</span></div>
+            <div class="goal-row moment"><span class="goal-min">14&prime;</span><span class="goal-scorer"><span class="goal-emoji" aria-hidden="true">⚽</span> Daragh McDaid<span class="key-badge">First goal</span></span><span class="goal-run">1 - 0</span><a class="goal-watch" href="https://app.veo.co/clubs/milngavie-fc/clips/527fe9b5-c993-4a18-9a04-cc73ed0ec3d0/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch Highlight</a></div>
+            <div class="goal-row"><span class="goal-min">89&prime;</span><span class="goal-scorer"><span class="goal-emoji" aria-hidden="true">⚽</span> Miles McNulty</span><span class="goal-run">2 - 0</span><a class="goal-watch" href="https://app.veo.co/clubs/milngavie-fc/clips/c1bf9188-691f-4c57-93d8-953bd0ad1995/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch Highlight</a></div>
           </div>
         </div>
         <button type="button" class="result-photo-link" id="resultPhotoBtn" aria-haspopup="dialog" aria-label="View the team celebration photo full size">
